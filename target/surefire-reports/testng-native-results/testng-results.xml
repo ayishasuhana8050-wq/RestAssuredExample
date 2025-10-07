@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="22" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-26T10:39:43 IST" name="Surefire suite" finished-at="2025-09-26T10:39:55 IST" duration-ms="11752">
+    <groups>
+    </groups>
+    <test started-at="2025-09-26T10:39:43 IST" name="Surefire test" finished-at="2025-09-26T10:39:55 IST" duration-ms="11752">
+      <class name="com.example.RestAssuredExample.JSONPracticeTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:43 IST" name="setup" finished-at="2025-09-26T10:39:43 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="basicAuthTest()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:43 IST" name="basicAuthTest" finished-at="2025-09-26T10:39:45 IST" duration-ms="2320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basicAuthTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:45 IST" name="tearDown" finished-at="2025-09-26T10:39:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="dataDrivenPostTest(int,java.lang.String,java.lang.String)[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:45 IST" name="dataDrivenPostTest" data-provider="postData" finished-at="2025-09-26T10:39:47 IST" duration-ms="1685" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[DataProvider Title 1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[This is body 1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dataDrivenPostTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:45 IST" name="setup" finished-at="2025-09-26T10:39:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:47 IST" name="tearDown" finished-at="2025-09-26T10:39:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="dataDrivenPostTest(int,java.lang.String,java.lang.String)[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:47 IST" name="dataDrivenPostTest" data-provider="postData" finished-at="2025-09-26T10:39:48 IST" duration-ms="624" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[DataProvider Title 2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[This is body 2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dataDrivenPostTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:47 IST" name="setup" finished-at="2025-09-26T10:39:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="tearDown" finished-at="2025-09-26T10:39:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="dataDrivenPostTest(int,java.lang.String,java.lang.String)[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="dataDrivenPostTest" data-provider="postData" finished-at="2025-09-26T10:39:48 IST" duration-ms="749" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[DataProvider Title 3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[This is body 3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dataDrivenPostTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="setup" finished-at="2025-09-26T10:39:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="tearDown" finished-at="2025-09-26T10:39:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="setup" finished-at="2025-09-26T10:39:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="deserializationExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:48 IST" name="deserializationExample" finished-at="2025-09-26T10:39:49 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deserializationExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="tearDown" finished-at="2025-09-26T10:39:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="setup" finished-at="2025-09-26T10:39:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="extractValuesFromArray()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="extractValuesFromArray" finished-at="2025-09-26T10:39:49 IST" duration-ms="716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractValuesFromArray -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="tearDown" finished-at="2025-09-26T10:39:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="extractValuesFromNestedJson()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="extractValuesFromNestedJson" finished-at="2025-09-26T10:39:49 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractValuesFromNestedJson -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="setup" finished-at="2025-09-26T10:39:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="tearDown" finished-at="2025-09-26T10:39:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="extractValuesFromObject()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="extractValuesFromObject" finished-at="2025-09-26T10:39:50 IST" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extractValuesFromObject -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:49 IST" name="setup" finished-at="2025-09-26T10:39:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="tearDown" finished-at="2025-09-26T10:39:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="setup" finished-at="2025-09-26T10:39:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getWithRequestAndResponseSpec()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="getWithRequestAndResponseSpec" finished-at="2025-09-26T10:39:50 IST" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getWithRequestAndResponseSpec -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="tearDown" finished-at="2025-09-26T10:39:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="setup" finished-at="2025-09-26T10:39:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="hamcrestApiExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:50 IST" name="hamcrestApiExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hamcrestApiExample -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="hamcrestListExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="hamcrestListExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hamcrestListExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="hamcrestStringExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="hamcrestStringExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hamcrestStringExample -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="jsonArrayExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="jsonArrayExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jsonArrayExample -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="jsonObjectExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="jsonObjectExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jsonObjectExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="nestedJsonExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="nestedJsonExample" finished-at="2025-09-26T10:39:51 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nestedJsonExample -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="tearDown" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="setup" finished-at="2025-09-26T10:39:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="postWithRequestAndResponseSpec()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:51 IST" name="postWithRequestAndResponseSpec" finished-at="2025-09-26T10:39:52 IST" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postWithRequestAndResponseSpec -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="tearDown" finished-at="2025-09-26T10:39:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="setup" finished-at="2025-09-26T10:39:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="serializationExample()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="serializationExample" finished-at="2025-09-26T10:39:52 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- serializationExample -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="tearDown" finished-at="2025-09-26T10:39:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="setup" finished-at="2025-09-26T10:39:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testConditionalLogging()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="testConditionalLogging" finished-at="2025-09-26T10:39:52 IST" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConditionalLogging -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="tearDown" finished-at="2025-09-26T10:39:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="setup" finished-at="2025-09-26T10:39:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoggingRequestAndResponse()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:52 IST" name="testLoggingRequestAndResponse" finished-at="2025-09-26T10:39:53 IST" duration-ms="655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoggingRequestAndResponse -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:53 IST" name="tearDown" finished-at="2025-09-26T10:39:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:53 IST" name="setup" finished-at="2025-09-26T10:39:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testReusableGet()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:53 IST" name="testReusableGet" finished-at="2025-09-26T10:39:54 IST" duration-ms="615" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReusableGet -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="tearDown" finished-at="2025-09-26T10:39:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="setup" finished-at="2025-09-26T10:39:54 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testReusablePost()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="testReusablePost" finished-at="2025-09-26T10:39:54 IST" duration-ms="610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReusablePost -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="tearDown" finished-at="2025-09-26T10:39:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="setup" finished-at="2025-09-26T10:39:54 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tokenAuthTest()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:54 IST" name="tokenAuthTest" finished-at="2025-09-26T10:39:55 IST" duration-ms="486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tokenAuthTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.example.RestAssuredExample.JSONPracticeTest@5dbe30be]" started-at="2025-09-26T10:39:55 IST" name="tearDown" finished-at="2025-09-26T10:39:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.example.RestAssuredExample.JSONPracticeTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
